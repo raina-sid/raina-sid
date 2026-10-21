@@ -15,4 +15,4 @@ How I approach it: [how I evaluate evaluations](https://raina-sid.github.io/meth
 **Where the work is**
 
 - Writing: [raina-sid.github.io](https://raina-sid.github.io)
-- Contributions to Inspect and inspect_evals (UK AISI): [issues and PRs](https://github.com/issues?q=author%3Araina-sid+org%3AUKGovernmentBEIS)
+- Contributions to UK AISI's Inspect: [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai/issues?q=author%3Araina-sid) · [inspect_evals](https://github.com/UKGovernmentBEIS/inspect_evals/issues?q=author%3Araina-sid)
