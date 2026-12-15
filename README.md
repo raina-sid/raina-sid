@@ -16,3 +16,4 @@ How I approach it: [how I evaluate evaluations](https://raina-sid.github.io/meth
 
 - Writing: [raina-sid.github.io](https://raina-sid.github.io)
 - Contributions to UK AISI's Inspect: [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai/issues?q=author%3Araina-sid) · [inspect_evals](https://github.com/UKGovernmentBEIS/inspect_evals/issues?q=author%3Araina-sid)
+- AgentDojo: [issues and PRs](https://github.com/ethz-spylab/agentdojo/issues?q=author%3Araina-sid)
